@@ -30,3 +30,18 @@ This means that allied AI receive **NO** aim bonuses in close quarters combat an
 **NOTE:** Optimal range and maximum range are the same for almost all weapons.
 
 ## AllyMechMasterTree
+
+![Default ally AI behavior tree with Just Wait, GoToLocation, AttackTarget, Follow, and Wait commands.]()
+
+**NOTE:** This is a non-comprehensive breakdown of how AI works in Unreal Engine 5.
+
+The default ally AI in MW5C is quite simplistic, hence the creation of this mod repo. The AI tree generally works this way:
+
+- Top down from selectors and sequences
+- Left to right for commands coming off a selector/sequence.
+
+For example, `AttackTargetCommand` is comprised of only **three** items:
+
+1. Sequence with Blackboard Based Condition modifier.
+2. Set combat Target with Distance Between modifier (set to Optimal Range) and Move W.R.T. (With Regard To) Target data tracker.
+3. Run Behavior: BT_MechCombat
