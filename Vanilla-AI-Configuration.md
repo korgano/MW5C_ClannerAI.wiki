@@ -1,6 +1,6 @@
 ## LanceMateBehaviorConfig
 
-![]()
+![Default LanceMateBehaviorConfig values.](https://github.com/korgano/MW5C_ClannerAI/blob/main/Media/AI_Vanilla/mw5c-AI-01.png?raw=true)
 
 This file controls a large number of variables that affect ally AI performance. The relevant ones for modders are as follows:
 
@@ -18,10 +18,13 @@ Default Target Weights
 * Left Torso: 15.89
 * Left Arm: 7.0
 * Left Leg: 10.33
+* Right Torso: 15.89
+* Right Arm: 7.0
+* Right Leg: 10.33
 
 ## Default Aim Curve
 
-![Default aim curve going from Y:1.2 at X:0 to Y:0.8 at X:0.8 to Y:0.4 at X:1200. ]()
+![Default aim curve going from Y:1.2 at X:0 to Y:0.8 at X:0.8 to Y:0.4 at X:1200. ](https://github.com/korgano/MW5C_ClannerAI/blob/main/Media/AI_Vanilla/mw5c-AI-02.png?raw=true)
 
 The default aim curve is used across multiple AI `BehaviorConfig` files. The aim curve goes from from Y:1.2 at X:0 to Y:0.8 at X:0.8 to Y:0.4 at X:1200.
 
@@ -31,7 +34,7 @@ This means that allied AI receive **NO** aim bonuses in close quarters combat an
 
 ## AllyMechMasterTree
 
-![Default ally AI behavior tree with Just Wait, GoToLocation, AttackTarget, Follow, and Wait commands.]()
+![Default ally AI behavior tree with Just Wait, GoToLocation, AttackTarget, Follow, and Wait commands.](https://github.com/korgano/MW5C_ClannerAI/blob/main/Media/AI_Vanilla/mw5c-AI-04.png?raw=true)
 
 **NOTE:** This is a non-comprehensive breakdown of how AI works in Unreal Engine 5.
 
